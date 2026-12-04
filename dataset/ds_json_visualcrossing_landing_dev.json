@@ -31,8 +31,7 @@
 				"folderPath": {
 					"value": "@tolower(\nconcat(\n'landing/visualcrossing/',\ndataset().city,\n'/year=', formatDateTime(dataset().date,'yyyy'),\n'/month=', formatDateTime(dataset().date,'MM'),\n'/day=', formatDateTime(dataset().date,'dd')\n)\n)",
 					"type": "Expression"
-				},
-				"fileSystem": "atmos-landing-dev-001"
+				}
 			}
 		},
 		"schema": {}

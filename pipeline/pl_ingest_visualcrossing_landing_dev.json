@@ -3,10 +3,8 @@
 	"properties": {
 		"activities": [
 			{
-				"name": "copy visualcrossing_to_landing",
+				"name": "copy_visualcrossing_to_landing",
 				"type": "Copy",
-				"state": "Inactive",
-				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
@@ -51,7 +49,7 @@
 								"value": "@pipeline().parameters.date",
 								"type": "Expression"
 							},
-							"apikey": "L9PUH489VEJXKZMQEDLVS4TZQ"
+							"apikey": "XKTADLW43PBFXDVUF3X8VCS7T"
 						}
 					}
 				],
@@ -93,7 +91,7 @@
 					"url": "https://kv-atmos-dev-westus2-1.vault.azure.net/secrets/visualcrossing-api-key-dev/f9a51c11f6fb400db9f1f58eed92bac9?api-version=2025-07-01",
 					"authentication": {
 						"type": "MSI",
-						"resource": "https://vault.azure.net/.default"
+						"resource": "https://vault.azure.net/"
 					}
 				}
 			}
