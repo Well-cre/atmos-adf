@@ -49,7 +49,7 @@
 								"value": "@pipeline().parameters.date",
 								"type": "Expression"
 							},
-							"apikey": "XKTADLW43PBFXDVUF3X8VCS7T"
+							"apikey": "JALLVNB2MKZBQUF2GFAAHG8PY"
 						}
 					}
 				],
@@ -77,6 +77,8 @@
 			{
 				"name": "Web_get_apikey",
 				"type": "WebActivity",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
