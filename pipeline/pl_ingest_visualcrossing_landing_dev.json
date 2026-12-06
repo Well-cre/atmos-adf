@@ -9,7 +9,7 @@
 					{
 						"activity": "Web_get_apikey",
 						"dependencyConditions": [
-							"Skipped"
+							"Succeeded"
 						]
 					}
 				],
