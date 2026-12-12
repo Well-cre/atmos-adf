@@ -7,7 +7,10 @@
 		},
 		"parameters": {
 			"ano": {
-				"type": "int"
+				"type": "string"
+			},
+			"file_name": {
+				"type": "string"
 			}
 		},
 		"folder": {
@@ -18,8 +21,12 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().file_name",
+					"type": "Expression"
+				},
 				"folderPath": {
-					"value": "@toLower(\n    concat('landing/inmet/ano' ,\n    dataset().ano)\n))",
+					"value": "@toLower(\n    concat('landing/inmet/ano' ,\n    dataset().ano\n))",
 					"type": "Expression"
 				},
 				"fileSystem": "atmos-landing-dev-oo1"
