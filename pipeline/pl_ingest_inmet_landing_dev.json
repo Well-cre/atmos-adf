@@ -40,8 +40,10 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"variableName": "",
-					"value": ""
+					"variableName": "year_list",
+					"value": [
+						""
+					]
 				}
 			}
 		],
@@ -50,6 +52,9 @@
 				"type": "string"
 			},
 			"startYear": {
+				"type": "int"
+			},
+			"endYear": {
 				"type": "int"
 			}
 		},
