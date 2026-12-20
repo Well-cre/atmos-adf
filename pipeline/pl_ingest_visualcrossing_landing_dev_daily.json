@@ -5,6 +5,8 @@
 			{
 				"name": "copy_visualcrossing_to_landing",
 				"type": "Copy",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "current_date",
@@ -87,6 +89,8 @@
 			{
 				"name": "Web_get_apikey",
 				"type": "WebActivity",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
@@ -109,6 +113,8 @@
 				"name": "current_date",
 				"description": "dado diario",
 				"type": "SetVariable",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "Web_get_apikey",
