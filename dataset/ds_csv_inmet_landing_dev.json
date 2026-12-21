@@ -29,10 +29,10 @@
 					"type": "Expression"
 				},
 				"folderPath": {
-					"value": "@toLower(\n    concat('landing/inmet/microdados/',\n    dataset().id_estacao,\n    '/ano' ,\n    dataset().ano\n))",
+					"value": "@toLower(\n  concat(\n    'inmet/microdados/',\n    dataset().id_estacao,\n    '/ano/',\n    dataset().ano\n  )\n)",
 					"type": "Expression"
 				},
-				"fileSystem": "atmos-landing-dev-oo1"
+				"fileSystem": "landing"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
