@@ -75,6 +75,8 @@
 						{
 							"name": "copy_visualcrossing_to_landing",
 							"type": "Copy",
+							"state": "Inactive",
+							"onInactiveMarkAs": "Succeeded",
 							"dependsOn": [],
 							"policy": {
 								"timeout": "0.12:00:00",
@@ -140,7 +142,7 @@
 											"type": "Expression"
 										},
 										"file_name": {
-											"value": "@toLower(\n  concat(\n    'atmos_',\n    pipeline().parameters.city,\n    '_',\n    replace(string(item()), '-', ''),\n    '.json'\n  )\n)",
+											"value": "@toLower(\n  concat(\n    'atmos_',\n    replace(pipeline().parameters.city, ' ', '_'),\n    '_',\n    replace(string(item()), '-', ''),\n    '.json'\n  )\n)",
 											"type": "Expression"
 										}
 									}
